@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+
+<html lang="en"> <head> <meta charset="UTF-8"> <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>The One and Only, Perfect English to Gen-Alpha Translator</title>
+
+<style> * { box-sizing: border-box; } body { margin: 0; min-height: 100vh; padding: 25px; font-family: Arial, Helvetica, sans-serif; color: #f5efff; display: flex; justify-content: center; align-items: center; background: radial-gradient(circle at 15% 15%, rgba(150, 110, 190, 0.22), transparent 30%), radial-gradient(circle at 85% 80%, rgba(100, 65, 150, 0.24), transparent 32%), radial-gradient(circle at 50% 100%, rgba(180, 140, 220, 0.10), transparent 35%), #080709; } .container { width: 100%; max-width: 1100px; padding: 35px; background: rgba(14, 12, 17, 0.94); border: 1px solid rgba(190, 160, 220, 0.18); border-radius: 28px; box-shadow: 0 0 50px rgba(130, 90, 170, 0.12), inset 0 0 30px rgba(255,255,255,0.015); } h1 { text-align: center; margin: 0; font-size: 34px; letter-spacing: -0.5px; } .subtitle { text-align: center; color: #c9bfd4; margin: 10px 0 28px; } .aura-box { text-align: center; margin-bottom: 25px; font-weight: bold; } #auraStatus { color: #cba8ee; } .boxes { display: grid; grid-template-columns: 1fr 1fr; gap: 22px; } h2 { margin-bottom: 10px; } textarea { width: 100%; height: 250px; resize: vertical; border: 1px solid rgba(160, 130, 190, 0.15); border-radius: 18px; padding: 18px; font-size: 17px; line-height: 1.5; outline: none; background: #f3eef7; color: #17131a; transition: 0.2s; } textarea:focus { border-color: #a98ac7; box-shadow: 0 0 18px rgba(150, 110, 190, 0.22); } .controls { text-align: center; margin-top: 25px; } .level-area { text-align: center; margin-top: 22px; color: #d5cadd; } select, button { border: none; border-radius: 999px; padding: 13px 21px; margin: 5px; font-size: 15px; font-weight: bold; cursor: pointer; transition: 0.2s; } button:hover { transform: translateY(-2px) scale(1.03); } .translate { background: #9b6bc0; color: white; } .random { background: #c7a7e8; color: #17121c; } .copy { background: #eee7f4; color: #17121c; } .clear { background: #29252d; color: #eee7f4; border: 1px solid #49424e; } select { background: #eee7f4; color: #17121c; } .examples { margin-top: 30px; padding: 20px; border-radius: 18px; background: rgba(170, 130, 200, 0.055); border: 1px solid rgba(180, 150, 210, 0.08); } .examples h3 { margin-top: 0; } .example { margin: 8px 0; color: #cfc6d7; } @media (max-width: 750px) { .boxes { grid-template-columns: 1fr; } .container { padding: 22px; } h1 { font-size: 25px; } } </style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h1> 💀 The One and Only, Perfect English to Gen-Alpha Translator </h1>
+
+<div class="subtitle"> Turn normal English into actual Gen-Alpha language without destroying the original meaning. </div>
+
+<div class="aura-box"> Current Aura: <span id="auraStatus">Awaiting translation...</span> </div>
+
+<div class="boxes">
+
+<div>
+
+<h2>🇬🇧 English</h2>
+
+<textarea id="input" placeholder="Type a normal English sentence..." ></textarea>
+
+</div>
+
+<div>
+
+<h2>🗿 Gen-Alpha</h2>
+
+<textarea id="output" placeholder="The brainrot shall manifest here..." readonly ></textarea>
+
+</div>
+
+</div>
+
+<div class="level-area">
+
+<label for="level"> 🧠 Brainrot Level: </label>
+
+<select id="level">
+
+<option value="1"> Civilised </option>
+
+<option value="2"> Slightly Cooked </option>
+
+<option value="3" selected> Maximum Aura </option>
+
+<option value="4"> Absolutely Cooked </option>
+
+<option value="5"> Nuclear Brainrot </option>
+
+</select>
+
+</div>
+
+<div class="controls">
+
+<button class="translate" onclick="translateText()"> 🗿 GENERATE AURA </button>
+
+<button class="random" onclick="randomSentence()"> 🎲 RANDOM SENTENCE </button>
+
+<button class="copy" onclick="copyText()"> 📋 COPY </button>
+
+<button class="clear" onclick="clearText()"> 🗑️ CLEAR </button>
+
+</div>
+
+<div class="examples">
+
+<h3>💡 Can't think of anything?</h3>
+
+<div class="example"> 🎲 Press RANDOM SENTENCE and let the translator cook. </div>
+
+<div class="example"> Example: "My friend stole a box from KFC." </div>
+
+<div class="example"> Example: "The teacher gave us a huge amount of homework." </div>
+
+<div class="example"> Example: "My classmate asked a girl out, but she rejected him." </div>
+
+</div>
+
+</div>
+
+<script> /* ========================================================= PHRASE TRANSLATIONS ========================================================= */ const phrases = { "how are you": "what's the aura check twin", "what are you doing": "what are you cooking twin", "what are you doing here": "why did bro spawn here", "are you serious": "bro is actually being deadass", "are you joking": "ain't no way bro is serious", "that's crazy": "nah that's actually diabolical", "that is crazy": "nah that's actually diabolical", "i can't believe this": "bro I genuinely cannot believe this", "i don't believe you": "bro is NOT beating the cap allegations", "let's go": "WE BALL", "good luck": "may your aura carry you", "good job": "common W", "well done": "massive W", "be quiet": "stop yapping", "stop talking": "bro please stop yapping", "what happened": "what's the lore", "what is happening": "what is this lore", "what is going on": "bro what is going on", "i am tired": "I'm absolutely cooked", "i am bored": "I'm in my boredom arc", "i am hungry": "the Fanum Tax is calling", "i am studying": "I'm locked in", "i am going to study": "I'm about to lock in", "i have homework": "I have a side quest", "i have an exam": "I have a boss fight", "i passed": "common W", "i failed": "I just took the most generational L", "thank you": "W human, appreciate you", "you're welcome": "say less", "you are welcome": "say less", "no way": "AIN'T NO WAY", "i agree": "real", "i disagree": "respectfully, massive L", "i am sorry": "my fault twin", "what is this": "what in the Ohio is this", "why did you do that": "bro had one job", "i am going to sleep": "I'm logging off", "i stayed awake all night": "I stayed up all night and cooked my sleep schedule", "i forgot": "my brain just rage quit", "i don't understand": "I do not comprehend the lore", "he is handsome": "bro is genuinely facially blessed", "he is not handsome": "bro is not exactly facially blessed", "she is beautiful": "she is actually serving", "she rejected him": "she hit him with the generational L", "he rejected her": "he hit her with the generational L" }; /* ========================================================= WORD TRANSLATIONS ========================================================= */ const words = { "hello": "yo", "hi": "yo", "hey": "yo", "friend": "twin", "friends": "the squad", "classmate": "twin", "classmates": "the squad", "boy": "bro", "girl": "girl", "good": "W", "great": "goated", "amazing": "peak", "awesome": "fire", "cool": "valid", "perfect": "immaculate", "bad": "L", "terrible": "atrocious", "boring": "NPC", "really": "deadass", "very": "mad", "extremely": "astronomically", "crazy": "unhinged", "serious": "deadass", "honestly": "ngl", "literally": "deadass", "obviously": "be so fr", "probably": "lowkey", "definitely": "highkey", "money": "bands", "rich": "aura-loaded", "poor": "financially cooked", "problem": "L", "problems": "L's", "easy": "light work", "difficult": "final-boss difficulty", "school": "the trenches", "teacher": "the final boss", "teachers": "the final bosses", "homework": "side quest", "exam": "boss fight", "exams": "boss fights", "test": "boss fight", "tests": "boss fights", "studying": "locking in", "study": "lock in", "smart": "big-brain", "stupid": "cooked", "idiot": "NPC", "win": "W", "winning": "farming W's", "winner": "absolute sigma", "lose": "take an L", "losing": "getting cooked", "loss": "L", "handsome": "facially blessed", "beautiful": "serving", "pretty": "serving", "attractive": "aura-loaded", "rizz": "rizz", "aura": "aura", "sigma": "sigma", "skibidi": "skibidi", "gyatt": "gyatt", "mewing": "mewing", "mog": "mog", "mogging": "mogging", "cooked": "cooked", "locked": "locked in", "look": "peep", "watch": "peep", "go": "slide", "come": "pull up", "wait": "hold up", "stop": "chill", "now": "rn", "later": "l8r", "today": "rn", "tomorrow": "tmr", "because": "cuz", "please": "pls", "sorry": "my fault", "love": "fw", "like": "fw", "hate": "can't fw", "understand": "get", "understood": "say less", "food": "munchies", "eat": "devour", "hungry": "Fanum Tax ready", "sleep": "log off", "tired": "cooked", "popular": "aura-loaded", "famous": "mogging the timeline" }; /* ========================================================= SPECIAL CONTEXT RULES ========================================================= */ /* These rules happen before the normal word translator. This is what makes: "stole a box" become: "Fanum-taxed a box" instead of merely replacing "stole" with a random slang word. */ const contextRules = [ { pattern: /\bstole\b/gi, replacement: "Fanum-taxed" }, { pattern: /\bsteal\b/gi, replacement: "Fanum-tax" }, { pattern: /\bstolen\b/gi, replacement: "Fanum-taxed" }, { pattern: /\bstole\s+(my|his|her|the|a|an)\b/gi, replacement: "Fanum-taxed $1" }, { pattern: /\bstole\s+from\b/gi, replacement: "Fanum-taxed from" }, { pattern: /\btook\s+(my|his|her|the|a|an)\b/gi, replacement: "Fanum-taxed $1" }, { pattern: /\btook\b/gi, replacement: "Fanum-taxed" }, { pattern: /\bstealing\b/gi, replacement: "Fanum-taxing" }, { pattern: /\bstole\s+a\s+box\s+from\s+KFC\b/gi, replacement: "Fanum-taxed a box from KFC" } ]; /* ========================================================= RANDOM SENTENCES ========================================================= */ const randomSentences = [ "My friend stole a box from KFC.", "My friend forgot to study for the exam.", "The teacher gave us a huge amount of homework.", "My classmate asked a girl out, but she rejected him.", "I stayed awake all night playing games.", "My brother ate all the food in the fridge.", "The test was much harder than I expected.", "My friend got a perfect score on the exam.", "I forgot to bring my homework to school.", "The teacher caught him talking during class.", "She walked into the room like she owned the place.", "My friend tried to impress everyone and completely failed.", "He spent three hours trying to fix his computer.", "We were supposed to study, but we ended up talking for two hours.", "My classmate told the funniest joke during lunch.", "I accidentally sent the message to the wrong person.", "The teacher suddenly announced a surprise test.", "My friend said he had unlimited rizz, but nobody believed him.", "He tried to act cool and immediately embarrassed himself.", "I have absolutely no idea what is happening right now.", "My friend won the competition and celebrated like a legend.", "The entire class started laughing at the same time.", "I opened my homework and immediately regretted it.", "She answered every question correctly and saved the group.", "He forgot his password for the fifth time.", "We planned to study all evening but ended up playing games.", "My friend tried to rizz someone up and got rejected.", "The food was so good that my friend Fanum-taxed half of it.", "He walked into school five minutes late and acted like nothing happened.", "My friend spent all his money on snacks and now he is financially cooked." ]; /* ========================================================= TRANSLATION ========================================================= */ function translateText() { let text = document.getElementById("input").value; if (!text.trim()) { document.getElementById("output").value = "Bro typed NOTHING. Negative aura detected. 💀"; document.getElementById("auraStatus").textContent = "−1000 AURA"; return; } let result = text; /* STEP 1: Exact phrase translations. */ const sortedPhrases = Object.keys(phrases) .sort((a,b) => b.length - a.length); for (const phrase of sortedPhrases) { const regex = new RegExp( "\\b" + escapeRegex(phrase) + "\\b", "gi" ); result = result.replace( regex, phrases[phrase] ); } /* STEP 2: Context rules. Fanum Tax, for example, is treated as an action rather than a random noun. */ for (const rule of contextRules) { result = result.replace( rule.pattern, rule.replacement ); } /* STEP 3: Individual words. Important: Fanum-taxed is NOT in the word list, so it will not get destroyed afterwards. */ const sortedWords = Object.keys(words) .sort((a,b) => b.length - a.length); for (const word of sortedWords) { const regex = new RegExp( "\\b" + escapeRegex(word) + "\\b", "gi" ); result = result.replace( regex, words[word] ); } /* STEP 4: Brainrot seasoning. */ const level = Number( document.getElementById("level").value ); if (level >= 2) { result = addNaturalEnding(result); } if (level >= 3) { result = addBrainrot(result); } if (level >= 4) { result = increaseBrainrot(result); } if (level >= 5) { result = nuclearBrainrot(result); } /* STEP 5: Aura score. */ let aura = Math.floor(Math.random() * 701) + 300; if (level === 1) aura -= 100; if (level === 4) aura += 300; if (level === 5) aura += 700; let auraText; if (aura >= 1500) { auraText = "ASCENDED AURA 🗿🔥"; } else if (aura >= 1000) { auraText = "GENERATIONAL AURA 🔥"; } else if (aura >= 700) { auraText = "MASSIVE W 🗿"; } else if (aura >= 400) { auraText = "+AURA"; } else { auraText = "NEUTRAL AURA"; } document.getElementById("auraStatus").textContent = auraText + " (" + aura + ")"; document.getElementById("output").value = result; } /* ========================================================= BRAINROT LEVELS ========================================================= */ function addNaturalEnding(text) { const endings = [ " fr", " fr fr", " no cap", " ong", " deadass", " twin" ]; if (Math.random() < 0.4) { return text + randomItem(endings); } return text; } function addBrainrot(text) { const additions = [ " 💀", " 😭", " 🗿", " that's crazy", " bro is cooked", " common W", " massive L" ]; if (Math.random() < 0.45) { return text + randomItem(additions); } return text; } function increaseBrainrot(text) { if (Math.random() < 0.5) { return "bro really " + text.charAt(0).toLowerCase() + text.slice(1); } return text; } function nuclearBrainrot(text) { const openings = [ "nah bro,", "yo twin,", "ain't no way,", "bro really" ]; const endings = [ " 💀🗿", " fr fr no cap", " ong this is crazy", " bro is cooked 💀" ]; return ( randomItem(openings) + " " + text.charAt(0).toLowerCase() + text.slice(1) + randomItem(endings) ); } /* ========================================================= RANDOM SENTENCE ========================================================= */ function randomSentence() { const sentence = randomItem(randomSentences); document.getElementById("input").value = sentence; translateText(); } /* ========================================================= COPY ========================================================= */ function copyText() { const output = document.getElementById("output"); if (!output.value) return; navigator.clipboard .writeText(output.value) .then(() => { alert( "Brainrot copied. Aura secured. 🗿🔥" ); }) .catch(() => { alert( "Copy failed. Select the text manually and copy it 💀" ); }); } /* ========================================================= CLEAR ========================================================= */ function clearText() { document.getElementById("input").value = ""; document.getElementById("output").value = ""; document.getElementById("auraStatus").textContent = "Awaiting translation..."; } /* ========================================================= HELPERS ========================================================= */ function randomItem(array) { return array[ Math.floor( Math.random() * array.length ) ]; } function escapeRegex(string) { return string.replace( /[.*+?^${}()|[\]\\]/g, "\\$&" ); } </script>
+
+</body> </html>
